@@ -14,7 +14,7 @@ jobs:
 
       - name: Select Xcode 16.4 (รองรับ iOS 12)
         run: |
-          if [ -d "/Applications/Xcode_15.4.app" ]; then
+          if [ -d "/Applications/Xcode_16.4.app" ]; then
             sudo xcode-select -s /Applications/Xcode_16.4.app
           fi
           xcodebuild -version
